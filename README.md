@@ -10,6 +10,10 @@ A Model Context Protocol (MCP) server implementation
 for [4EVERLAND Hosting](https://docs.4everland.org/hositng/what-is-hosting) enabling instant deployment of AI-generated
 code to decentralized storage networks like Greenfield, IPFS, and Arweave.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/4everland-4everland-hosting-mcp).
+
 ## Overview
 
 The 4EVERLAND Hosting MCP Server enables users to leverage AI-driven workflows to deploy code instantly to decentralized
